@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre — Marcus Bonassi | Perícias MB — Engenheiro Eletricista e Perito Judicial</title>
+  <meta name="description" content="Conheça Marcus Bonassi: Engenheiro Eletricista com mais de 15 anos de experiência prática em campo. Perito Judicial com atuação em laudos técnicos em energia e forense digital.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'accent': '#4ce346',
+            'accent-dark': '#3abd35',
+            'accent-darker': '#2a8a28',
+            'accent-light': '#eafce9',
+          },
+          fontFamily: {
+            'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+            'body': ['"Inter"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-white text-gray-900 font-body antialiased">
+
+  <!-- HEADER -->
+  <header class="site-header fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <span class="material-symbols-outlined text-accent text-[28px]" style="font-variation-settings: 'FILL' 1, 'wght' 600;">gavel</span>
+        <div class="flex flex-col">
+          <span class="text-lg font-extrabold text-gray-900 tracking-wider font-headline leading-none">PERÍCIAS MB</span>
+          <span class="text-[10px] text-gray-400 tracking-[0.2em] uppercase">Engenharia &amp; Perícia Judicial</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-8">
+        <a href="index.html" class="nav-link text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors pb-1">Início</a>
+        <a href="laudo-icms-energia.html" class="nav-link text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors pb-1">ICMS Energia</a>
+        <a href="pericia-energia.html" class="nav-link text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors pb-1">Perícia Elétrica</a>
+        <a href="forense-digital.html" class="nav-link text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors pb-1">Forense Digital</a>
+        <a href="sobre.html" class="nav-link text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors pb-1">Sobre</a>
+        <a href="https://wa.me/5511999999999?text=Olá, gostaria de solicitar uma análise técnica." target="_blank" rel="noopener"
+           class="bg-accent hover:bg-accent-dark text-white px-6 py-2.5 rounded-lg font-headline font-bold text-xs tracking-widest uppercase transition-colors shadow-sm shadow-accent/20">
+          Solicitar Análise
+        </a>
+      </nav>
+      <button id="menu-btn" class="lg:hidden p-2 -mr-2" aria-label="Abrir menu">
+        <span class="material-symbols-outlined text-3xl text-gray-900">menu</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE OVERLAY -->
+  <div id="mobile-overlay" class="mobile-overlay fixed inset-0 z-[55] bg-black/30"></div>
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu" class="mobile-menu fixed top-0 right-0 w-80 h-full z-[60] bg-white shadow-2xl">
+    <div class="flex justify-between items-center px-6 h-20 border-b border-gray-100">
+      <span class="text-lg font-bold text-gray-900 font-headline tracking-wider">PERÍCIAS MB</span>
+      <button id="close-menu" class="p-2 -mr-2" aria-label="Fechar menu">
+        <span class="material-symbols-outlined text-2xl text-gray-500">close</span>
+      </button>
+    </div>
+    <nav class="flex flex-col gap-1 p-4">
+      <a href="index.html" class="px-4 py-3 rounded-lg text-gray-900 font-medium hover:bg-gray-50">Início</a>
+      <a href="laudo-icms-energia.html" class="px-4 py-3 rounded-lg text-gray-900 font-medium hover:bg-gray-50">ICMS Energia</a>
+      <a href="pericia-energia.html" class="px-4 py-3 rounded-lg text-gray-900 font-medium hover:bg-gray-50">Perícia Elétrica</a>
+      <a href="forense-digital.html" class="px-4 py-3 rounded-lg text-gray-900 font-medium hover:bg-gray-50">Forense Digital</a>
+      <a href="sobre.html" class="px-4 py-3 rounded-lg text-gray-900 font-medium hover:bg-gray-50">Sobre</a>
+      <div class="mt-4 px-4">
+        <a href="https://wa.me/5511999999999" target="_blank" rel="noopener"
+           class="block bg-accent text-white px-6 py-3 rounded-lg font-headline font-bold text-sm tracking-widest uppercase text-center">Solicitar Análise</a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main class="pt-20">
+
+    <!-- HERO / PROFILE SECTION -->
+    <section class="page-hero py-20 lg:py-28 px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+
+        <!-- Photo -->
+        <div class="lg:col-span-5">
+          <div class="profile-frame relative max-w-md mx-auto lg:mx-0">
+            <img src="img/perfil-marcus.jpg" alt="Marcus Bonassi — Engenheiro Eletricista e Perito Judicial"
+                 class="w-full aspect-[3/4] object-cover object-top rounded-sm shadow-2xl">
+            <!-- Badge -->
+            <div class="absolute -bottom-6 -right-6 bg-accent text-white px-8 py-5 rounded-xl shadow-xl">
+              <span class="block text-3xl font-extrabold font-headline leading-none">15+</span>
+              <span class="text-[11px] uppercase tracking-widest font-semibold opacity-90">Anos em campo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bio -->
+        <div class="lg:col-span-7">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="accent-line"></div>
+            <span class="text-xs font-semibold text-gray-500 tracking-[0.25em] uppercase">O Especialista</span>
+          </div>
+          <h1 class="font-headline text-4xl lg:text-5xl font-extrabold text-gray-900 leading-[1.1] tracking-tight mb-6">
+            Marcus Bonassi
+          </h1>
+          <p class="text-accent font-headline font-bold text-lg mb-8">Engenheiro Eletricista | Perito Judicial</p>
+
+          <div class="space-y-4 text-gray-500 text-lg font-light leading-relaxed">
+            <p>
+              Sou Engenheiro Eletricista com mais de 15 anos de experiência prática em campo. Minha trajetória profissional foi construída em contato direto com sistemas elétricos reais — de instalações residenciais a plantas industriais complexas.
+            </p>
+            <p>
+              Essa vivência direta me deu uma compreensão que vai além da teoria: entendo como os sistemas falham, onde surgem as irregularidades e como documentar tecnicamente cada situação para que tenha validade em processos judiciais.
+            </p>
+            <p>
+              Hoje, atuo como Perito Judicial, elaborando laudos técnicos em energia elétrica, ICMS sobre energia, energia solar e forense digital. Meu compromisso é com a verdade técnica — entregar laudos precisos, fundamentados e úteis para advogados, magistrados e empresas que buscam segurança jurídica.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAJETÓRIA -->
+    <section class="py-20 lg:py-28 px-6 lg:px-8 bg-white">
+      <div class="max-w-7xl mx-auto">
+        <div class="max-w-2xl mb-16">
+          <div class="accent-line mb-6"></div>
+          <h2 class="font-headline text-3xl lg:text-4xl font-bold text-gray-900 tracking-tight mb-4">
+            Trajetória profissional
+          </h2>
+          <p class="text-gray-500 text-lg font-light">
+            Uma carreira construída na prática, com foco em resultados técnicos e jurídicos.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Formação -->
+          <div class="bg-gray-50 p-8 rounded-xl border border-gray-100">
+            <span class="material-symbols-outlined text-accent text-3xl mb-4 block" style="font-variation-settings: 'FILL' 1;">school</span>
+            <h3 class="font-headline text-xl font-bold text-gray-900 mb-4">Formação Acadêmica</h3>
+            <ul class="space-y-4">
+              <li class="flex items-start gap-3">
+                <div class="w-2 h-2 rounded-full bg-accent mt-2 flex-shrink-0"></div>
+                <div>
+                  <span class="font-semibold text-gray-900 block">Engenharia Elétrica</span>
+                  <span class="text-gray-500 text-sm">Graduação completa em Engenharia Elétrica</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <div class="w-2 h-2 rounded-full bg-accent mt-2 flex-shrink-0"></div>
+                <div>
+                  <span class="font-semibold text-gray-900 block">Especialização em Sistemas de Potência</span>
+                  <span class="text-gray-500 text-sm">Aprofundamento em sistemas elétricos de potência e distribuição</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <div class="w-2 h-2 rounded-full bg-accent mt-2 flex-shrink-0"></div>
+                <div>
+                  <span class="font-semibold text-gray-900 block">Formação em Perícia Judicial</span>
+                  <span class="text-gray-500 text-sm">Capacitação específica em perícia técnica judicial</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Experiência -->
+          <div class="bg-gray-50 p-8 rounded-xl border border-gray-100">
+            <span class="material-symbols-outlined text-accent text-3xl mb-4 block" style="font-variation-settings: 'FILL' 1;">engineering</span>
+            <h3 class="font-headline text-xl font-bold text-gray-900 mb-4">Experiência em Campo</h3>
+            <ul class="space-y-4">
+              <li class="flex items-start gap-3">
+                <div class="w-2 h-2 rounded-full bg-accent mt-2 flex-shrink-0"></div>
+                <div>
+                  <span class="font-semibold text-gray-900 block">Instalações Industriais</span>
+                  <span class="text-gray-500 text-sm">Projetos, manutenção e diagnóstico de falhas em plantas industriais</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <div class="w-2 h-2 rounded-full bg-accent mt-2 flex-shrink-0"></div>
+                <div>
+                  <span class="font-semibold text-gray-900 block">Sistemas de Medição e Distribuição</span>
+                  <span class="text-gray-500 text-sm">Vivência prática com medidores, transformadores e quadros de distribuição</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <div class="w-2 h-2 rounded-full bg-accent mt-2 flex-shrink-0"></div>
+                <div>
+                  <span class="font-semibold text-gray-900 block">Laudos e Assistência Técnica</span>
+                  <span class="text-gray-500 text-sm">Centenas de laudos técnicos elaborados para processos judiciais</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIFERENCIAL -->
+    <section class="py-20 lg:py-28 px-6 lg:px-8 bg-gray-50">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <div class="accent-line mx-auto mb-6"></div>
+          <h2 class="font-headline text-3xl lg:text-4xl font-bold text-gray-900 tracking-tight mb-4">
+            O que me diferencia
+          </h2>
+          <p class="text-gray-500 text-lg font-light">
+            Não sou apenas um engenheiro que faz laudos. Sou um profissional que conhece os sistemas na prática.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-white p-8 rounded-xl border border-gray-100 text-center">
+            <div class="w-16 h-16 rounded-2xl bg-accent/10 flex items-center justify-center mx-auto mb-6">
+              <span class="material-symbols-outlined text-accent text-3xl" style="font-variation-settings: 'FILL' 1;">construction</span>
+            </div>
+            <h4 class="font-headline text-lg font-bold text-gray-900 mb-3">Experiência Prática</h4>
+            <p class="text-gray-500 text-sm leading-relaxed">
+              Mais de 15 anos trabalhando diretamente em campo com sistemas elétricos. Conheço os problemas reais, não apenas a teoria.
+            </p>
+          </div>
+
+          <div class="bg-white p-8 rounded-xl border border-gray-100 text-center">
+            <div class="w-16 h-16 rounded-2xl bg-accent/10 flex items-center justify-center mx-auto mb-6">
+              <span class="material-symbols-outlined text-accent text-3xl" style="font-variation-settings: 'FILL' 1;">description</span>
+            </div>
+            <h4 class="font-headline text-lg font-bold text-gray-900 mb-3">Laudos que Decidem</h4>
+            <p class="text-gray-500 text-sm leading-relaxed">
+              Laudos elaborados com rigor técnico e clareza, que servem como base sólida para decisões judiciais e administrativas.
+            </p>
+          </div>
+
+          <div class="bg-white p-8 rounded-xl border border-gray-100 text-center">
+            <div class="w-16 h-16 rounded-2xl bg-accent/10 flex items-center justify-center mx-auto mb-6">
+              <span class="material-symbols-outlined text-accent text-3xl" style="font-variation-settings: 'FILL' 1;">handshake</span>
+            </div>
+            <h4 class="font-headline text-lg font-bold text-gray-900 mb-3">Linguagem Clara</h4>
+            <p class="text-gray-500 text-sm leading-relaxed">
+              Traduzo problemas técnicos complexos em linguagem acessível para advogados, juízes e partes envolvidas no processo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CREDENCIAIS -->
+    <section class="py-20 lg:py-28 px-6 lg:px-8 bg-white">
+      <div class="max-w-7xl mx-auto">
+        <div class="bg-gray-900 rounded-2xl p-10 lg:p-16 text-white relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-64 h-64 bg-accent/10 rounded-full blur-3xl pointer-events-none"></div>
+
+          <div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <div class="w-12 h-[3px] bg-accent rounded mb-6"></div>
+              <h2 class="font-headline text-3xl lg:text-4xl font-bold tracking-tight mb-6">
+                Credenciais e Registros
+              </h2>
+              <p class="text-gray-300 text-lg font-light leading-relaxed">
+                Todas as credenciais necessárias para atuar com segurança jurídica e autoridade técnica em processos judiciais.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div class="bg-white/5 border border-white/10 rounded-xl p-6">
+                <span class="material-symbols-outlined text-accent text-3xl mb-3 block" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+                <h4 class="font-headline font-bold mb-2">CREA Ativo</h4>
+                <p class="text-gray-400 text-sm">Registro ativo no Conselho Regional de Engenharia e Agronomia.</p>
+              </div>
+              <div class="bg-white/5 border border-white/10 rounded-xl p-6">
+                <span class="material-symbols-outlined text-accent text-3xl mb-3 block" style="font-variation-settings: 'FILL' 1;">shield</span>
+                <h4 class="font-headline font-bold mb-2">Perito Judicial</h4>
+                <p class="text-gray-400 text-sm">Cadastro no sistema nacional de peritos judiciais.</p>
+              </div>
+              <div class="bg-white/5 border border-white/10 rounded-xl p-6">
+                <span class="material-symbols-outlined text-accent text-3xl mb-3 block" style="font-variation-settings: 'FILL' 1;">bolt</span>
+                <h4 class="font-headline font-bold mb-2">NR-10</h4>
+                <p class="text-gray-400 text-sm">Habilitação em segurança em instalações e serviços com eletricidade.</p>
+              </div>
+              <div class="bg-white/5 border border-white/10 rounded-xl p-6">
+                <span class="material-symbols-outlined text-accent text-3xl mb-3 block" style="font-variation-settings: 'FILL' 1;">verified</span>
+                <h4 class="font-headline font-bold mb-2">ABNT / IEEE</h4>
+                <p class="text-gray-400 text-sm">Laudos em conformidade com normas técnicas nacionais e internacionais.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ÁREAS DE ATUAÇÃO -->
+    <section class="py-20 lg:py-28 px-6 lg:px-8 bg-gray-50">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <div class="accent-line mx-auto mb-6"></div>
+          <h2 class="font-headline text-3xl lg:text-4xl font-bold text-gray-900 tracking-tight mb-4">
+            Áreas de atuação
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <a href="laudo-icms-energia.html" class="service-card bg-white p-6 rounded-xl border border-gray-100 text-center group block">
+            <span class="material-symbols-outlined text-accent text-4xl mb-4 block" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+            <h4 class="font-headline font-bold text-gray-900 mb-2">ICMS Energia</h4>
+            <p class="text-gray-500 text-sm mb-4">Laudos para recuperação tributária</p>
+            <span class="text-accent text-sm font-semibold group-hover:underline">Ver mais &rarr;</span>
+          </a>
+          <a href="pericia-energia.html" class="service-card bg-white p-6 rounded-xl border border-gray-100 text-center group block">
+            <span class="material-symbols-outlined text-accent text-4xl mb-4 block" style="font-variation-settings: 'FILL' 1;">bolt</span>
+            <h4 class="font-headline font-bold text-gray-900 mb-2">Energia Elétrica</h4>
+            <p class="text-gray-500 text-sm mb-4">Perícia em sistemas e instalações</p>
+            <span class="text-accent text-sm font-semibold group-hover:underline">Ver mais &rarr;</span>
+          </a>
+          <a href="pericia-energia.html#solar" class="service-card bg-white p-6 rounded-xl border border-gray-100 text-center group block">
+            <span class="material-symbols-outlined text-accent text-4xl mb-4 block" style="font-variation-settings: 'FILL' 1;">solar_power</span>
+            <h4 class="font-headline font-bold text-gray-900 mb-2">Energia Solar</h4>
+            <p class="text-gray-500 text-sm mb-4">Sistemas fotovoltaicos e performance</p>
+            <span class="text-accent text-sm font-semibold group-hover:underline">Ver mais &rarr;</span>
+          </a>
+          <a href="forense-digital.html" class="service-card bg-white p-6 rounded-xl border border-gray-100 text-center group block">
+            <span class="material-symbols-outlined text-accent text-4xl mb-4 block" style="font-variation-settings: 'FILL' 1;">fingerprint</span>
+            <h4 class="font-headline font-bold text-gray-900 mb-2">Forense Digital</h4>
+            <p class="text-gray-500 text-sm mb-4">Assinaturas e provas digitais</p>
+            <span class="text-accent text-sm font-semibold group-hover:underline">Ver mais &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="py-20 lg:py-28 px-6 lg:px-8 bg-white">
+      <div class="max-w-3xl mx-auto text-center">
+        <div class="accent-line mx-auto mb-6"></div>
+        <h2 class="font-headline text-3xl lg:text-5xl font-bold text-gray-900 tracking-tight mb-6">
+          Vamos conversar sobre o seu caso?
+        </h2>
+        <p class="text-gray-500 text-lg font-light mb-10 max-w-xl mx-auto">
+          Entre em contato diretamente comigo. Explique sua situação e juntos vamos encontrar a melhor abordagem técnica.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="https://wa.me/5511999999999?text=Olá Marcus, gostaria de conversar sobre um caso." target="_blank" rel="noopener"
+             class="bg-accent hover:bg-accent-dark text-white px-10 py-4 rounded-lg font-headline font-bold text-sm tracking-[0.1em] uppercase transition-all shadow-lg shadow-accent/20 inline-flex items-center justify-center gap-3">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Falar pelo WhatsApp
+          </a>
+          <a href="mailto:contato@periciasmb.com.br"
+             class="border border-gray-200 bg-white hover:bg-gray-50 text-gray-700 px-10 py-4 rounded-lg font-headline font-semibold text-sm tracking-[0.1em] uppercase transition-all inline-flex items-center justify-center gap-2">
+            <span class="material-symbols-outlined text-lg">mail</span>
+            Enviar E-mail
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-white py-16 px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+        <div class="lg:col-span-2">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="material-symbols-outlined text-accent text-2xl" style="font-variation-settings: 'FILL' 1;">gavel</span>
+            <span class="text-lg font-bold tracking-wider font-headline">PERÍCIAS MB</span>
+          </div>
+          <p class="text-gray-400 text-sm leading-relaxed max-w-sm">Perícia judicial e extrajudicial em engenharia elétrica, energia solar, ICMS sobre energia e forense digital.</p>
+        </div>
+        <div>
+          <h4 class="font-headline font-bold text-sm uppercase tracking-widest mb-5">Serviços</h4>
+          <ul class="space-y-3 text-gray-400 text-sm">
+            <li><a href="laudo-icms-energia.html" class="hover:text-accent transition-colors">Laudo ICMS Energia</a></li>
+            <li><a href="pericia-energia.html" class="hover:text-accent transition-colors">Perícia em Energia Elétrica</a></li>
+            <li><a href="pericia-energia.html#solar" class="hover:text-accent transition-colors">Energia Solar</a></li>
+            <li><a href="forense-digital.html" class="hover:text-accent transition-colors">Forense Digital</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-headline font-bold text-sm uppercase tracking-widest mb-5">Contato</h4>
+          <ul class="space-y-3 text-gray-400 text-sm">
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-base text-accent">mail</span>contato@periciasmb.com.br</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-base text-accent">phone</span>(11) 99999-9999</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-base text-accent">location_on</span>São Paulo, SP</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-gray-500 text-xs">&copy; 2024 Perícias MB — Marcus Bonassi. Todos os direitos reservados.</p>
+        <p class="text-gray-500 text-xs">Engenheiro Eletricista | Perito Judicial | CREA Ativo</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/5511999999999?text=Olá, gostaria de solicitar uma análise técnica." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Contato via WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

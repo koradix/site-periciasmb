@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perícia em Energia Elétrica e Solar | Perícias MB — Marcus Bonassi</title>
+  <meta name="description" content="Perícia técnica em sistemas elétricos e energia solar. Análise de falhas, consumo, medidores, instalações industriais e sistemas fotovoltaicos.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'accent': '#4ce346',
+            'accent-dark': '#3abd35',
+            'accent-darker': '#2a8a28',
+            'accent-light': '#eafce9',
+          },
+          fontFamily: {
+            'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+            'body': ['"Inter"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-white text-gray-900 font-body antialiased">
+
+  <!-- HEADER -->
+  <header class="site-header fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <span class="material-symbols-outlined text-accent text-[28px]" style="font-variation-settings: 'FILL' 1, 'wght' 600;">gavel</span>
+        <div class="flex flex-col">
+          <span class="text-lg font-extrabold text-gray-900 tracking-wider font-headline leading-none">PERÍCIAS MB</span>
+          <span class="text-[10px] text-gray-400 tracking-[0.2em] uppercase">Engenharia &amp; Perícia Judicial</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-8">
+        <a href="index.html" class="nav-link text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors pb-1">Início</a>
+        <a href="laudo-icms-energia.html" class="nav-link text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors pb-1">ICMS Energia</a>
+        <a href="pericia-energia.html" class="nav-link text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors pb-1">Perícia Elétrica</a>
+        <a href="forense-digital.html" class="nav-link text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors pb-1">Forense Digital</a>
+        <a href="sobre.html" class="nav-link text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors pb-1">Sobre</a>
+        <a href="https://wa.me/5511999999999?text=Olá, gostaria de solicitar uma perícia em energia." target="_blank" rel="noopener"
+           class="bg-accent hover:bg-accent-dark text-white px-6 py-2.5 rounded-lg font-headline font-bold text-xs tracking-widest uppercase transition-colors shadow-sm shadow-accent/20">
+          Solicitar Análise
+        </a>
+      </nav>
+      <button id="menu-btn" class="lg:hidden p-2 -mr-2" aria-label="Abrir menu">
+        <span class="material-symbols-outlined text-3xl text-gray-900">menu</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE OVERLAY -->
+  <div id="mobile-overlay" class="mobile-overlay fixed inset-0 z-[55] bg-black/30"></div>
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu" class="mobile-menu fixed top-0 right-0 w-80 h-full z-[60] bg-white shadow-2xl">
+    <div class="flex justify-between items-center px-6 h-20 border-b border-gray-100">
+      <span class="text-lg font-bold text-gray-900 font-headline tracking-wider">PERÍCIAS MB</span>
+      <button id="close-menu" class="p-2 -mr-2" aria-label="Fechar menu">
+        <span class="material-symbols-outlined text-2xl text-gray-500">close</span>
+      </button>
+    </div>
+    <nav class="flex flex-col gap-1 p-4">
+      <a href="index.html" class="px-4 py-3 rounded-lg text-gray-900 font-medium hover:bg-gray-50">Início</a>
+      <a href="laudo-icms-energia.html" class="px-4 py-3 rounded-lg text-gray-900 font-medium hover:bg-gray-50">ICMS Energia</a>
+      <a href="pericia-energia.html" class="px-4 py-3 rounded-lg text-gray-900 font-medium hover:bg-gray-50">Perícia Elétrica</a>
+      <a href="forense-digital.html" class="px-4 py-3 rounded-lg text-gray-900 font-medium hover:bg-gray-50">Forense Digital</a>
+      <a href="sobre.html" class="px-4 py-3 rounded-lg text-gray-900 font-medium hover:bg-gray-50">Sobre</a>
+      <div class="mt-4 px-4">
+        <a href="https://wa.me/5511999999999" target="_blank" rel="noopener"
+           class="block bg-accent text-white px-6 py-3 rounded-lg font-headline font-bold text-sm tracking-widest uppercase text-center">Solicitar Análise</a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main class="pt-20">
+
+    <!-- PAGE HERO -->
+    <section class="page-hero py-20 lg:py-28 px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto">
+        <div class="max-w-3xl">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="accent-line"></div>
+            <span class="text-xs font-semibold text-gray-500 tracking-[0.25em] uppercase">Energia Elétrica &amp; Solar</span>
+          </div>
+          <h1 class="font-headline text-4xl lg:text-5xl xl:text-6xl font-extrabold text-gray-900 leading-[1.1] tracking-tight mb-6">
+            Perícia Técnica em Sistemas Elétricos e
+            <span class="text-accent">Energia Solar</span>
+          </h1>
+          <p class="text-lg lg:text-xl text-gray-500 leading-relaxed font-light max-w-2xl mb-8">
+            Diagnóstico técnico especializado em falhas de instalações elétricas, problemas com concessionárias, análise de consumo e sistemas fotovoltaicos.
+          </p>
+          <a href="https://wa.me/5511999999999?text=Olá, gostaria de solicitar uma perícia em energia elétrica." target="_blank" rel="noopener"
+             class="bg-accent hover:bg-accent-dark text-white px-10 py-4 rounded-lg font-headline font-bold text-sm tracking-[0.1em] uppercase transition-all shadow-lg shadow-accent/20 inline-flex items-center gap-3">
+            Solicitar Perícia Técnica
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERÍCIA ELÉTRICA -->
+    <section class="py-20 lg:py-28 px-6 lg:px-8 bg-white">
+      <div class="max-w-7xl mx-auto">
+        <div class="max-w-2xl mb-16">
+          <div class="accent-line mb-6"></div>
+          <h2 class="font-headline text-3xl lg:text-4xl font-bold text-gray-900 tracking-tight mb-4">
+            Perícia em Energia Elétrica
+          </h2>
+          <p class="text-gray-500 text-lg font-light">
+            Atuamos em todas as situações que envolvem disputas técnicas sobre sistemas elétricos, desde falhas de instalação até litígios com concessionárias.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Falhas em instalações -->
+          <div class="service-card bg-gray-50 p-8 rounded-xl border border-gray-100">
+            <span class="material-symbols-outlined text-accent text-3xl mb-4 block" style="font-variation-settings: 'FILL' 1;">electrical_services</span>
+            <h3 class="font-headline text-xl font-bold text-gray-900 mb-3">Falhas em Instalações</h3>
+            <p class="text-gray-500 leading-relaxed mb-4">
+              Investigação técnica de falhas em instalações elétricas residenciais, comerciais e industriais. Identificação de causas de incêndios, choques e danos a equipamentos.
+            </p>
+            <ul class="space-y-2 text-gray-500 text-sm">
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-base">check</span>Curtos-circuitos e sobrecargas</li>
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-base">check</span>Conformidade com NBR-5410</li>
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-base">check</span>Análise de causas de incêndio elétrico</li>
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-base">check</span>Laudos de segurança NR-10</li>
+            </ul>
+          </div>
+
+          <!-- Problemas com concessionária -->
+          <div class="service-card bg-gray-50 p-8 rounded-xl border border-gray-100">
+            <span class="material-symbols-outlined text-accent text-3xl mb-4 block" style="font-variation-settings: 'FILL' 1;">domain</span>
+            <h3 class="font-headline text-xl font-bold text-gray-900 mb-3">Problemas com Concessionária</h3>
+            <p class="text-gray-500 leading-relaxed mb-4">
+              Perícia técnica em disputas entre consumidores e concessionárias de energia. Análise de cobranças, qualidade do fornecimento e danos causados.
+            </p>
+            <ul class="space-y-2 text-gray-500 text-sm">
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-base">check</span>Cobranças indevidas e faturas contestadas</li>
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-base">check</span>Qualidade e continuidade de fornecimento</li>
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-base">check</span>Danos por variação de tensão</li>
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-base">check</span>TOI — Termo de Ocorrência de Irregularidade</li>
+            </ul>
+          </div>
+
+          <!-- Análise de consumo -->
+          <div class="service-card bg-gray-50 p-8 rounded-xl border border-gray-100">
+            <span class="material-symbols-outlined text-accent text-3xl mb-4 block" style="font-variation-settings: 'FILL' 1;">monitoring</span>
+            <h3 class="font-headline text-xl font-bold text-gray-900 mb-3">Análise de Consumo e Cobrança</h3>
+            <p class="text-gray-500 leading-relaxed mb-4">
+              Auditoria técnica detalhada de faturas de energia para identificar inconsistências, cobranças abusivas e oportunidades de adequação tarifária.
+            </p>
+            <ul class="space-y-2 text-gray-500 text-sm">
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-base">check</span>Auditoria de faturas e tarifas</li>
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-base">check</span>Adequação de demanda contratada</li>
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-base">check</span>Análise de fator de potência</li>
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-base">check</span>Revisão de modalidade tarifária</li>
+            </ul>
+          </div>
+
+          <!-- Medidores e fraudes -->
+          <div class="service-card bg-gray-50 p-8 rounded-xl border border-gray-100">
+            <span class="material-symbols-outlined text-accent text-3xl mb-4 block" style="font-variation-settings: 'FILL' 1;">speed</span>
+            <h3 class="font-headline text-xl font-bold text-gray-900 mb-3">Medidores e Fraudes</h3>
+            <p class="text-gray-500 leading-relaxed mb-4">
+              Perícia em equipamentos de medição para identificar adulterações, falhas de calibração ou acusações injustas por parte das concessionárias.
+            </p>
+            <ul class="space-y-2 text-gray-500 text-sm">
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-base">check</span>Verificação de medidores</li>
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-base">check</span>Análise de adulteração</li>
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-base">check</span>Defesa contra TOI</li>
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-base">check</span>Calibração e metrologia</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENERGIA SOLAR -->
+    <section id="solar" class="py-20 lg:py-28 px-6 lg:px-8 bg-gray-50">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+          <div>
+            <div class="accent-line mb-6"></div>
+            <h2 class="font-headline text-3xl lg:text-4xl font-bold text-gray-900 tracking-tight mb-6">
+              Perícia em Energia Solar
+            </h2>
+            <p class="text-gray-500 text-lg font-light leading-relaxed mb-8">
+              O mercado de energia solar cresce rapidamente no Brasil, e com ele surgem problemas técnicos que demandam perícia especializada: baixo desempenho, vícios de instalação, problemas de projeto e disputas contratuais.
+            </p>
+            <p class="text-gray-500 text-lg font-light leading-relaxed mb-8">
+              Atuamos na investigação técnica de sistemas fotovoltaicos, identificando falhas, quantificando perdas e emitindo laudos com validade para ações judiciais.
+            </p>
+
+            <a href="https://wa.me/5511999999999?text=Olá, gostaria de solicitar uma perícia em energia solar." target="_blank" rel="noopener"
+               class="bg-accent hover:bg-accent-dark text-white px-8 py-3.5 rounded-lg font-headline font-bold text-sm tracking-[0.1em] uppercase transition-all shadow-lg shadow-accent/20 inline-flex items-center gap-3">
+              Solicitar Perícia Solar
+            </a>
+          </div>
+
+          <div class="space-y-5">
+            <div class="bg-white p-6 rounded-xl border border-gray-100">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center flex-shrink-0">
+                  <span class="material-symbols-outlined text-accent">solar_power</span>
+                </div>
+                <div>
+                  <h4 class="font-headline font-bold text-gray-900 mb-1">Problemas de Performance</h4>
+                  <p class="text-gray-500 text-sm leading-relaxed">Análise de geração abaixo do esperado, degradação de módulos e falhas de inversores.</p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-white p-6 rounded-xl border border-gray-100">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center flex-shrink-0">
+                  <span class="material-symbols-outlined text-accent">construction</span>
+                </div>
+                <div>
+                  <h4 class="font-headline font-bold text-gray-900 mb-1">Vícios de Instalação</h4>
+                  <p class="text-gray-500 text-sm leading-relaxed">Erros de projeto, dimensionamento incorreto e instalações fora das normas técnicas.</p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-white p-6 rounded-xl border border-gray-100">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center flex-shrink-0">
+                  <span class="material-symbols-outlined text-accent">task_alt</span>
+                </div>
+                <div>
+                  <h4 class="font-headline font-bold text-gray-900 mb-1">Vistorias Técnicas</h4>
+                  <p class="text-gray-500 text-sm leading-relaxed">Inspeção de conformidade com normas ABNT e requisitos da concessionária local.</p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-white p-6 rounded-xl border border-gray-100">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center flex-shrink-0">
+                  <span class="material-symbols-outlined text-accent">gavel</span>
+                </div>
+                <div>
+                  <h4 class="font-headline font-bold text-gray-900 mb-1">Disputas Contratuais</h4>
+                  <p class="text-gray-500 text-sm leading-relaxed">Laudos para ações contra empresas instaladoras por promessas não cumpridas de economia.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTALAÇÕES INDUSTRIAIS -->
+    <section class="py-20 lg:py-28 px-6 lg:px-8 bg-white">
+      <div class="max-w-7xl mx-auto">
+        <div class="bg-gray-900 rounded-2xl p-10 lg:p-16 text-white relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-64 h-64 bg-accent/10 rounded-full blur-3xl pointer-events-none"></div>
+          <div class="relative z-10">
+            <div class="w-12 h-[3px] bg-accent rounded mb-6"></div>
+            <h2 class="font-headline text-3xl lg:text-4xl font-bold tracking-tight mb-6">
+              Instalações Industriais
+            </h2>
+            <p class="text-gray-300 text-lg font-light leading-relaxed max-w-2xl mb-10">
+              Experiência prática em perícias de instalações industriais de grande porte, incluindo análise de sistemas de potência, proteção, aterramento e quadros de distribuição.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+              <div class="bg-white/5 border border-white/10 rounded-xl p-6">
+                <span class="material-symbols-outlined text-accent text-3xl mb-3 block" style="font-variation-settings: 'FILL' 1;">precision_manufacturing</span>
+                <h4 class="font-headline font-bold mb-2">Sistemas de Potência</h4>
+                <p class="text-gray-400 text-sm">Análise de transformadores, barramentos e sistemas de alimentação.</p>
+              </div>
+              <div class="bg-white/5 border border-white/10 rounded-xl p-6">
+                <span class="material-symbols-outlined text-accent text-3xl mb-3 block" style="font-variation-settings: 'FILL' 1;">security</span>
+                <h4 class="font-headline font-bold mb-2">Proteção e Aterramento</h4>
+                <p class="text-gray-400 text-sm">Verificação de sistemas de proteção contra surtos, curtos e descargas atmosféricas.</p>
+              </div>
+              <div class="bg-white/5 border border-white/10 rounded-xl p-6">
+                <span class="material-symbols-outlined text-accent text-3xl mb-3 block" style="font-variation-settings: 'FILL' 1;">assignment</span>
+                <h4 class="font-headline font-bold mb-2">Conformidade NR-10</h4>
+                <p class="text-gray-400 text-sm">Laudos de conformidade com a Norma Regulamentadora de segurança em eletricidade.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="py-20 lg:py-28 px-6 lg:px-8 bg-gray-50">
+      <div class="max-w-3xl mx-auto text-center">
+        <div class="accent-line mx-auto mb-6"></div>
+        <h2 class="font-headline text-3xl lg:text-5xl font-bold text-gray-900 tracking-tight mb-6">
+          Tem um problema elétrico que precisa de laudo técnico?
+        </h2>
+        <p class="text-gray-500 text-lg font-light mb-10 max-w-xl mx-auto">
+          Entre em contato e descreva sua situação. Avaliamos a melhor abordagem técnica para o seu caso.
+        </p>
+        <a href="https://wa.me/5511999999999?text=Olá, gostaria de solicitar uma perícia em energia." target="_blank" rel="noopener"
+           class="bg-accent hover:bg-accent-dark text-white px-10 py-4 rounded-lg font-headline font-bold text-sm tracking-[0.1em] uppercase transition-all shadow-lg shadow-accent/20 inline-flex items-center gap-3">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Solicitar Perícia Técnica
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-white py-16 px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+        <div class="lg:col-span-2">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="material-symbols-outlined text-accent text-2xl" style="font-variation-settings: 'FILL' 1;">gavel</span>
+            <span class="text-lg font-bold tracking-wider font-headline">PERÍCIAS MB</span>
+          </div>
+          <p class="text-gray-400 text-sm leading-relaxed max-w-sm">Perícia judicial e extrajudicial em engenharia elétrica, energia solar, ICMS sobre energia e forense digital.</p>
+        </div>
+        <div>
+          <h4 class="font-headline font-bold text-sm uppercase tracking-widest mb-5">Serviços</h4>
+          <ul class="space-y-3 text-gray-400 text-sm">
+            <li><a href="laudo-icms-energia.html" class="hover:text-accent transition-colors">Laudo ICMS Energia</a></li>
+            <li><a href="pericia-energia.html" class="hover:text-accent transition-colors">Perícia em Energia Elétrica</a></li>
+            <li><a href="pericia-energia.html#solar" class="hover:text-accent transition-colors">Energia Solar</a></li>
+            <li><a href="forense-digital.html" class="hover:text-accent transition-colors">Forense Digital</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-headline font-bold text-sm uppercase tracking-widest mb-5">Contato</h4>
+          <ul class="space-y-3 text-gray-400 text-sm">
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-base text-accent">mail</span>contato@periciasmb.com.br</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-base text-accent">phone</span>(11) 99999-9999</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-base text-accent">location_on</span>São Paulo, SP</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-gray-500 text-xs">&copy; 2024 Perícias MB — Marcus Bonassi. Todos os direitos reservados.</p>
+        <p class="text-gray-500 text-xs">Engenheiro Eletricista | Perito Judicial | CREA Ativo</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/5511999999999?text=Olá, gostaria de solicitar uma perícia em energia." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Contato via WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
